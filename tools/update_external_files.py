@@ -49,7 +49,7 @@ CORES = [
     {
         'repo': 'kuzearcade/Arcade-NMK16_MiSTer',
         'branch': 'master',
-        'commit': '94920a4f4d04e022364bef8e089cb0ce847dd858',
+        'commit': '568ebe7d74a12b5f3aa95664c6d2edc9d95d2d16',
         'source': 'releases/',
     },
     {

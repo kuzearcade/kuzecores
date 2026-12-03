@@ -40,7 +40,9 @@
     <dip bits="6,7" name="Lives" ids="1,2,4,3"/>
     <dip bits="8" name="Unused (SW2:8)" ids="On,Off"/>
     <dip bits="9" name="Demo Sounds" ids="Off,On"/>
-    <dip bits="10,12" name="Coin B" ids="Free_Play,1C_4C,3C_1C,1C_2C,4C_1C,1C_3C,2C_1C,1C_1C"/>
+    <dip bits="10" name="Unused (SW2:6)" ids="On,Off"/>
+    <dip bits="11" name="Unused (SW2:5)" ids="On,Off"/>
+    <dip bits="12" name="Unused (SW2:4)" ids="On,Off"/>
     <dip bits="13,15" name="Coinage" ids="Free_Play,4C_1C,1C_3C,2C_1C,1C_4C,3C_1C,1C_2C,1C_1C"/>
   </switches>
 
